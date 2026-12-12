@@ -1,0 +1,26 @@
+.hotel-room-selection .hotel-booking-continue {
+  width: 100%;
+  min-height: 46px;
+  margin-top: 15px;
+  padding: 0 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  border: 1px solid #111;
+  color: #fff;
+  background: #111;
+  font-size: 11px;
+  font-weight: 600;
+  transition: background 160ms ease, border-color 160ms ease;
+}
+
+.hotel-room-selection .hotel-booking-continue:hover {
+  border-color: #a88b5e;
+  background: #292929;
+}
+
+.hotel-room-selection .hotel-booking-continue:focus-visible {
+  outline: 2px solid #a88b5e;
+  outline-offset: 3px;
+}

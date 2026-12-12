@@ -1,0 +1,660 @@
+.customer-account-page {
+  min-height: 100vh;
+  color: #171714;
+  background: #f7f3eb;
+  font-family: "DM Sans", sans-serif;
+}
+
+.customer-account-page button,
+.customer-account-page input,
+.customer-account-page select {
+  font: inherit;
+}
+
+.customer-account-page a:focus-visible,
+.customer-account-page button:focus-visible,
+.customer-account-page input:focus-visible,
+.customer-account-page select:focus-visible {
+  outline: 2px solid #a88b5e;
+  outline-offset: 3px;
+}
+
+.account-content {
+  min-height: calc(100vh - 70px);
+  padding: 126px 24px 66px;
+}
+
+.account-container {
+  width: min(1120px, 100%);
+  margin: 0 auto;
+}
+
+.account-page-heading {
+  margin-bottom: 27px;
+}
+
+.account-eyebrow {
+  margin: 0 0 8px;
+  color: #a88b5e;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+}
+
+.account-page-heading h1 {
+  margin: 0;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(36px, 5vw, 52px);
+  font-weight: 500;
+  letter-spacing: -0.035em;
+}
+
+.account-page-heading > p:last-child {
+  margin: 9px 0 0;
+  color: #716e67;
+  font-size: 12px;
+  line-height: 1.65;
+}
+
+.account-notice {
+  margin: 0 0 18px;
+  padding: 11px 14px;
+  border: 1px solid #d5e0d0;
+  color: #3c6340;
+  background: #f4f8f2;
+  font-size: 10px;
+  line-height: 1.55;
+}
+
+.account-layout {
+  display: grid;
+  grid-template-columns: 248px minmax(0, 1fr);
+  align-items: start;
+  gap: 23px;
+}
+
+.account-sidebar,
+.account-main-content,
+.account-booking-card,
+.account-booking-detail-card {
+  border: 1px solid rgba(31, 29, 25, 0.13);
+  background: #fff;
+}
+
+.account-sidebar {
+  padding: 17px;
+}
+
+.account-sidebar-customer {
+  padding: 4px 2px 16px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-bottom: 1px solid rgba(31, 29, 25, 0.1);
+}
+
+.account-sidebar-avatar {
+  width: 37px;
+  height: 37px;
+  display: grid;
+  flex: 0 0 auto;
+  place-items: center;
+  border: 1px solid rgba(168, 139, 94, 0.5);
+  border-radius: 50%;
+  color: #a88b5e;
+  background: #fcfaf6;
+}
+
+.account-sidebar-customer > div {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.account-sidebar-customer small {
+  color: #8c8880;
+  font-size: 7px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+.account-sidebar-customer strong {
+  overflow: hidden;
+  font-size: 10px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.account-sidebar nav {
+  padding-top: 11px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.account-sidebar nav > a {
+  min-height: 41px;
+  padding: 0 10px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #716e67;
+  font-size: 10px;
+  text-decoration: none;
+}
+
+.account-sidebar nav > a:hover,
+.account-sidebar nav > a.active {
+  color: #171714;
+  background: #f7f3eb;
+}
+
+.account-sidebar nav > a.active svg {
+  color: #a88b5e;
+}
+
+.account-sidebar-note {
+  margin: 17px 2px 1px;
+  padding-top: 13px;
+  border-top: 1px solid rgba(31, 29, 25, 0.1);
+  color: #827f78;
+  font-size: 9px;
+  line-height: 1.55;
+}
+
+.account-main-content {
+  min-width: 0;
+  padding: clamp(19px, 3vw, 29px);
+}
+
+.account-card-heading {
+  margin-bottom: 20px;
+}
+
+.account-card-heading h2 {
+  margin: 0;
+  font-family: "Playfair Display", serif;
+  font-size: 22px;
+  font-weight: 500;
+}
+
+.account-card-heading p {
+  margin: 6px 0 0;
+  color: #716e67;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.account-profile-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px 13px;
+}
+
+.account-field {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.account-field > span {
+  color: #45433e;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.account-field input,
+.account-field select {
+  width: 100%;
+  min-height: 42px;
+  padding: 9px 11px;
+  border: 1px solid #dedbd4;
+  border-radius: 0;
+  color: #171714;
+  background: #fff;
+  font-size: 11px;
+}
+
+.account-field input[aria-invalid="true"],
+.account-field select[aria-invalid="true"] {
+  border-color: #b94d42;
+}
+
+.account-field-error {
+  color: #a63831;
+  font-size: 9px;
+}
+
+.account-created-date {
+  margin: 17px 0 0;
+  padding: 12px 0;
+  border-top: 1px solid rgba(31, 29, 25, 0.1);
+  color: #716e67;
+  font-size: 10px;
+}
+
+.account-created-date strong {
+  color: #171714;
+}
+
+.account-form-error,
+.account-form-success {
+  grid-column: 1 / -1;
+  margin: 0;
+  padding: 10px 12px;
+  font-size: 10px;
+  line-height: 1.55;
+}
+
+.account-form-error {
+  border: 1px solid #e4c4bf;
+  color: #8d3932;
+  background: #fcf4f2;
+}
+
+.account-form-success {
+  border: 1px solid #d5e0d0;
+  color: #3c6340;
+  background: #f4f8f2;
+}
+
+.account-primary-button {
+  min-height: 43px;
+  grid-column: 1 / -1;
+  justify-self: start;
+  padding: 0 17px;
+  border: 1px solid #111;
+  color: white;
+  background: #111;
+  cursor: pointer;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.account-primary-button:hover {
+  border-color: #a88b5e;
+  background: #292929;
+}
+
+.account-booking-list {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.account-booking-card {
+  min-width: 0;
+  display: grid;
+  grid-template-columns: 190px minmax(0, 1fr);
+}
+
+.account-booking-image-wrap {
+  min-height: 180px;
+  position: relative;
+  overflow: hidden;
+  background: #e8e1d5;
+}
+
+.account-booking-image {
+  width: 100%;
+  height: 100%;
+  min-height: 180px;
+  display: block;
+  object-fit: cover;
+}
+
+.account-booking-copy {
+  min-width: 0;
+  padding: 17px;
+}
+
+.account-booking-topline {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.account-booking-reference {
+  color: #a88b5e;
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+.account-booking-status {
+  padding: 5px 7px;
+  color: #55744f;
+  background: #f1f6ef;
+  font-size: 8px;
+  white-space: nowrap;
+}
+
+.account-booking-copy h3 {
+  margin: 11px 0 4px;
+  font-family: "Playfair Display", serif;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+.account-booking-destination,
+.account-booking-room {
+  margin: 0;
+  color: #716e67;
+  font-size: 10px;
+  line-height: 1.55;
+}
+
+.account-booking-facts {
+  margin: 14px 0 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.account-booking-facts > div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.account-booking-facts dt {
+  color: #827f78;
+  font-size: 8px;
+}
+
+.account-booking-facts dd {
+  margin: 0;
+  color: #171714;
+  font-size: 9px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.account-booking-actions {
+  margin-top: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.account-booking-actions a {
+  color: #a88b5e;
+  font-size: 9px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.account-booking-actions a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.account-booking-link {
+  color: #a88b5e;
+  font-size: 10px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.account-booking-link:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.account-legacy-notice,
+.account-empty-state,
+.account-booking-not-found {
+  padding: 17px;
+  border: 1px solid rgba(31, 29, 25, 0.11);
+  color: #716e67;
+  background: #fcfaf6;
+  font-size: 10px;
+  line-height: 1.65;
+}
+
+.account-legacy-notice {
+  margin: 0 0 16px;
+  border-color: rgba(168, 139, 94, 0.3);
+}
+
+.account-empty-state {
+  text-align: center;
+}
+
+.account-empty-state h3,
+.account-booking-not-found h2 {
+  margin: 0 0 7px;
+  color: #171714;
+  font-family: "Playfair Display", serif;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.account-empty-state p,
+.account-booking-not-found p {
+  margin: 0 0 13px;
+}
+
+.account-empty-state a,
+.account-booking-not-found a {
+  color: #a88b5e;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.account-empty-state a:hover,
+.account-booking-not-found a:hover {
+  text-decoration: underline;
+}
+
+.account-booking-detail-card {
+  overflow: hidden;
+}
+
+.account-detail-photo {
+  height: 265px;
+  background: #e8e1d5;
+}
+
+.account-detail-photo .hotel-image-fallback,
+.account-detail-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.account-detail-body {
+  padding: 22px;
+}
+
+.account-detail-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.account-detail-heading h2 {
+  margin: 4px 0;
+  font-family: "Playfair Display", serif;
+  font-size: 26px;
+  font-weight: 500;
+}
+
+.account-detail-heading p {
+  margin: 0;
+  color: #716e67;
+  font-size: 10px;
+}
+
+.account-detail-facts {
+  margin: 18px 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.account-detail-facts > div {
+  padding: 11px;
+  background: #f7f3eb;
+}
+
+.account-detail-facts dt {
+  margin-bottom: 5px;
+  color: #716e67;
+  font-size: 8px;
+}
+
+.account-detail-facts dd {
+  margin: 0;
+  color: #171714;
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.account-detail-total {
+  grid-column: 1 / -1;
+}
+
+.account-detail-total dd {
+  color: #a88b5e;
+  font-size: 17px;
+}
+
+.account-footer {
+  padding: 17px 24px;
+  border-top: 1px solid rgba(31, 29, 25, 0.12);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  color: #716e67;
+  font-size: 9px;
+}
+
+.account-footer span {
+  color: #a88b5e;
+  font-family: "Playfair Display", serif;
+  font-size: 13px;
+}
+
+.account-footer p {
+  margin: 0;
+  text-align: right;
+}
+
+@media (max-width: 760px) {
+  .account-content {
+    padding: 104px 18px 48px;
+  }
+
+  .account-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 13px;
+  }
+
+  .account-sidebar {
+    padding: 11px 13px;
+  }
+
+  .account-sidebar-customer {
+    padding-bottom: 10px;
+  }
+
+  .account-sidebar nav {
+    padding-top: 8px;
+    flex-direction: row;
+  }
+
+  .account-sidebar nav > a {
+    flex: 1;
+    justify-content: center;
+  }
+
+  .account-sidebar-note {
+    display: none;
+  }
+
+  .account-booking-card {
+    grid-template-columns: 150px minmax(0, 1fr);
+  }
+
+  .account-booking-image-wrap,
+  .account-booking-image {
+    min-height: 160px;
+  }
+}
+
+@media (max-width: 520px) {
+  .account-content {
+    padding: 94px 14px 36px;
+  }
+
+  .account-page-heading {
+    margin-bottom: 18px;
+  }
+
+  .account-main-content {
+    padding: 17px 14px;
+  }
+
+  .account-profile-form,
+  .account-detail-facts {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .account-form-error,
+  .account-form-success,
+  .account-primary-button,
+  .account-detail-total {
+    grid-column: auto;
+  }
+
+  .account-booking-card {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .account-booking-image-wrap {
+    height: 190px;
+    min-height: 0;
+  }
+
+  .account-booking-image {
+    height: 100%;
+    min-height: 0;
+  }
+
+  .account-booking-facts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .account-detail-photo {
+    height: 205px;
+  }
+
+  .account-detail-body {
+    padding: 17px;
+  }
+
+  .account-detail-heading {
+    flex-direction: column;
+  }
+
+  .account-footer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .account-footer p {
+    text-align: left;
+  }
+}

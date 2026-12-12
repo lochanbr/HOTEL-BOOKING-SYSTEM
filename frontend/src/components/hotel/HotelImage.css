@@ -1,0 +1,44 @@
+.hotel-image-fallback {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 9px;
+  min-height: 120px;
+  color: #75664d;
+  background: #e8e1d5;
+  text-align: center;
+}
+
+.hotel-image-fallback span {
+  font-size: 10px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.hotel-gallery-tile > .hotel-image-fallback {
+  width: 100%;
+  height: 100%;
+}
+
+.hotel-gallery-viewer .hotel-image-fallback {
+  width: min(80vw, 1120px);
+  min-height: min(70vh, 680px);
+}
+
+.hotel-gallery-viewer .hotel-gallery-viewer-image {
+  max-width: min(1120px, 100%);
+  max-height: calc(100vh - 130px);
+  display: block;
+  object-fit: contain;
+}
+
+.hotel-room-photo > .hotel-image-fallback {
+  width: 100%;
+  height: 100%;
+  min-height: 255px;
+}
+
+.discovery-hotel-image.hotel-image-fallback {
+  min-height: 0;
+}
